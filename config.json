@@ -129,17 +129,17 @@
   },
   "update": {
     "enabled": true,
-    "version_code": 26,
-    "version_name": "1.0.25",
+    "version_code": 27,
+    "version_name": "1.0.26",
     "apk_url": "",
     "channels": [
       {
         "name": "Gitee 国内",
-        "url": "https://gitee.com/midpoint/guoman/releases/download/v1.0.25/app-debug.apk"
+        "url": "https://gitee.com/midpoint/guoman/releases/download/v1.0.26/app-debug.apk"
       }
     ],
-    "sha256": "851ec32bd38a2a11b5a72fba2c2743b6642af76937833cb758728fb2a36392fc",
-    "changelog": "修复红果网页改版导致详情页分集列表为空、剧集打不开的问题：完整分集改由官方单集详情接口（v5 签名）获取，网页免费试看同步适配新版 v1_ 标识",
+    "sha256": "3c3ac54c457f472fcca4c5d1a101dfc02305ba18e57a5efa1968a79b4c225d56",
+    "changelog": "观看历史不再被单部剧挤掉：最近看过的 6 部剧各自保留最新一集，其余记录按时间新旧保留到 50 条",
     "force": false
   },
   "desktop_update": {
