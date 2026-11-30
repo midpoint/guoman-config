@@ -129,17 +129,17 @@
   },
   "update": {
     "enabled": true,
-    "version_code": 28,
-    "version_name": "1.0.27",
+    "version_code": 29,
+    "version_name": "1.0.28",
     "apk_url": "",
     "channels": [
       {
         "name": "Gitee 国内",
-        "url": "https://gitee.com/midpoint/guoman/releases/download/v1.0.27/app-debug.apk"
+        "url": "https://gitee.com/midpoint/guoman/releases/download/v1.0.28/app-debug.apk"
       }
     ],
-    "sha256": "09d5467943cf95a19a22a1bc6ffd966ca8520ece9d013740f26b90c748a0867b",
-    "changelog": "1) 新增崩溃自动上报：闪退时把版本、设备和堆栈发到反馈群，便于定位 2) 加固播放页：路由参数异常或历史记录里的旧分集编号不会再导致闪退 3) 观看历史清理失败不再影响进度保存",
+    "sha256": "e2e14cb02cfb4a2e3587a9f7b7050830d54979364a547855eaa37aa2aef77a61",
+    "changelog": "修复历史记录里封面显示空白：官方接口下发的是带签名、会过期的 heic 封面（界面加载会 403），改为按图片哈希取公开 JPEG 缩略图；已保存的旧记录也会自动修正",
     "force": false
   },
   "desktop_update": {
