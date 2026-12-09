@@ -144,15 +144,15 @@
   },
   "desktop_update": {
     "enabled": true,
-    "version": "1.0.37",
-    "zip_url": "https://gitee.com/midpoint/guoman/releases/download/v1.0.37-win64/Guoman-1.0.37-win64-portable.zip",
-    "sha256": "1b669db09da22c579535b6c89d6fa8e89459cc110918bdabad37a48374a0a00a",
-    "changelog": "观看历史支持长按删除单条记录，删除前需确认；清空历史入口保留",
-    "page_url": "https://gitee.com/midpoint/guoman/releases/tag/v1.0.37-win64",
+    "version": "1.0.38",
+    "zip_url": "https://gitee.com/midpoint/guoman/releases/download/v1.0.38-win64/Guoman-1.0.38-win64-portable.zip",
+    "sha256": "e97c44c67fc72600bbc9cf028a3573e399cb86a4fc19babe2d082f35450e7510",
+    "changelog": "首页「继续观看」支持删除整部剧，删除前需确认；观看历史页仍可长按删除单条",
+    "page_url": "https://gitee.com/midpoint/guoman/releases/tag/v1.0.38-win64",
     "channels": [
       {
         "name": "Gitee 国内",
-        "url": "https://gitee.com/midpoint/guoman/releases/download/v1.0.37-win64/Guoman-1.0.37-win64-portable.zip"
+        "url": "https://gitee.com/midpoint/guoman/releases/download/v1.0.38-win64/Guoman-1.0.38-win64-portable.zip"
       }
     ]
   }
