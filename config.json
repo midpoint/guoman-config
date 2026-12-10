@@ -144,15 +144,15 @@
   },
   "desktop_update": {
     "enabled": true,
-    "version": "1.0.39",
-    "zip_url": "https://gitee.com/midpoint/guoman/releases/download/v1.0.39-win64/Guoman-1.0.39-win64-portable.zip",
-    "sha256": "de1c873e590e037bf8c6826465af4f31c377235fe02e3690747899ab73c30e79",
-    "changelog": "全屏播放时自动隐藏标题栏和播放控制条，移动鼠标或按键后显示，闲置 2.5 秒隐藏；全屏下 Esc 退出全屏、F11 切换全屏",
-    "page_url": "https://gitee.com/midpoint/guoman/releases/tag/v1.0.39-win64",
+    "version": "1.0.40",
+    "zip_url": "https://gitee.com/midpoint/guoman/releases/download/v1.0.40-win64/Guoman-1.0.40-win64-portable.zip",
+    "sha256": "bb0200e11611f0ce41afa67509e6b5358b5323fa60c1c96a9209b5c75f1d75b5",
+    "changelog": "修复新上架付费集提示「本集暂无可播放片源」：上游内联列表只给 ByteVC2（私有编码，无法解码），改从 fallback_api 按 codec_type=1 取 HEVC 片源；修复《万妖图录传》等剧详情页看不到其他季：红果网页搜索接口接入风控（444）后，站内搜索与分季改用 App 搜索接口（tab_type=29）",
+    "page_url": "https://gitee.com/midpoint/guoman/releases/tag/v1.0.40-win64",
     "channels": [
       {
         "name": "Gitee 国内",
-        "url": "https://gitee.com/midpoint/guoman/releases/download/v1.0.39-win64/Guoman-1.0.39-win64-portable.zip"
+        "url": "https://gitee.com/midpoint/guoman/releases/download/v1.0.40-win64/Guoman-1.0.40-win64-portable.zip"
       }
     ]
   }
