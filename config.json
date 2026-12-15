@@ -80,6 +80,8 @@
     "selected_items": "comic_series_rank",
     "hot_board": "comic_series_hot_play",
     "new_board": "comic_series_new_rank",
+    "search_board": "comic_series_hot_search",
+    "recommend_board": "comic_series_hot_rank",
     "monthly_pages": 3,
     "user_agent": "com.phoenix.read/71532 (Linux; U; Android 9; SM-N9860; Build/PQ3A.190705.10241111;tt-ok/3.12.13.20)"
   },
@@ -129,17 +131,17 @@
   },
   "update": {
     "enabled": true,
-    "version_code": 35,
-    "version_name": "1.0.34",
+    "version_code": 36,
+    "version_name": "1.0.35",
     "apk_url": "",
     "channels": [
       {
         "name": "Gitee 国内",
-        "url": "https://gitee.com/midpoint/guoman/releases/download/v1.0.34/app-debug.apk"
+        "url": "https://gitee.com/midpoint/guoman/releases/download/v1.0.35/app-debug.apk"
       }
     ],
-    "sha256": "a07f73a7e67197932c21817b1c36a633999208edd4688a3e99ecd9c241cc9698",
-    "changelog": "新增 DLNA 投屏到电视：播放页点投屏图标搜索局域网电视，当前集在电视上播放，手机可遥控播放/暂停/拖动进度，选集和下一集自动在电视上换播；电视只拿到本地中转链接，看不到上游真实地址",
+    "sha256": "e281377e11aac04b42891822b0ca00b3875d66a33977f9299d715c230bf7ddcf",
+    "changelog": "榜单新增推荐榜和热搜榜（官方榜单）：榜单页现有推荐、热播、月播、新剧、热搜五个榜。红果官方没有追更榜/预约榜，飙升榜匿名接口取不到数据，因此不提供，避免用伪造数据凑榜",
     "force": false
   },
   "desktop_update": {
