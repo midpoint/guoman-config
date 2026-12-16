@@ -131,17 +131,17 @@
   },
   "update": {
     "enabled": true,
-    "version_code": 37,
-    "version_name": "1.0.36",
+    "version_code": 38,
+    "version_name": "1.0.37",
     "apk_url": "",
     "channels": [
       {
         "name": "Gitee 国内",
-        "url": "https://gitee.com/midpoint/guoman/releases/download/v1.0.36/app-debug.apk"
+        "url": "https://gitee.com/midpoint/guoman/releases/download/v1.0.37/app-debug.apk"
       }
     ],
-    "sha256": "36ec6dfec44c08d0efce1ef0ae5cbc9009afb2c93b6198da2bba62ad797ff1bd",
-    "changelog": "修复榜单页窄屏下最后一个标签「新剧榜」被压成竖排文字：标签行改为可横向滑动，单个标签保持单行显示",
+    "sha256": "8bfbcbbece6c2d343da10bc1d2b422ec555027257c1b59c6d76952518efbd4dc",
+    "changelog": "新增跨设备同步：在设置页填入相同的同步账号与密钥，手机和电脑即可互相同步收藏与播放历史（历史删除、取消收藏也会同步），数据经 AES-256-GCM 加密后存储",
     "force": false
   },
   "desktop_update": {
@@ -157,5 +157,11 @@
         "url": "https://gitee.com/midpoint/guoman/releases/download/v1.0.40-win64/Guoman-1.0.40-win64-portable.zip"
       }
     ]
+  },
+  "sync": {
+    "enabled": true,
+    "supabase_url": "https://cgdzbpkyraqqibyemryr.supabase.co",
+    "supabase_anon_key": "sb_publishable_L81-bJ8j4fqUDPelOKYLRg_mD_kHBKx",
+    "table": "sync_blobs"
   }
 }
