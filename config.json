@@ -131,30 +131,30 @@
   },
   "update": {
     "enabled": true,
-    "version_code": 38,
-    "version_name": "1.0.37",
+    "version_code": 39,
+    "version_name": "1.0.38",
     "apk_url": "",
     "channels": [
       {
         "name": "Gitee 国内",
-        "url": "https://gitee.com/midpoint/guoman/releases/download/v1.0.37/app-debug.apk"
+        "url": "https://gitee.com/midpoint/guoman/releases/download/v1.0.38/app-debug.apk"
       }
     ],
-    "sha256": "8bfbcbbece6c2d343da10bc1d2b422ec555027257c1b59c6d76952518efbd4dc",
-    "changelog": "新增跨设备同步：在设置页填入相同的同步账号与密钥，手机和电脑即可互相同步收藏与播放历史（历史删除、取消收藏也会同步），数据经 AES-256-GCM 加密后存储",
+    "sha256": "c562ab21b8115133381fff98c99d3c16c39b98c789f4a01fb04b71cd1c888e01",
+    "changelog": "修复跨设备同步不生效：回到前台、打开首页或设置页时都会自动同步，「继续观看」能及时出现另一台设备的播放记录；进入设置页不再覆盖正在输入的同步账号与密钥",
     "force": false
   },
   "desktop_update": {
     "enabled": true,
-    "version": "1.0.40",
-    "zip_url": "https://gitee.com/midpoint/guoman/releases/download/v1.0.40-win64/Guoman-1.0.40-win64-portable.zip",
-    "sha256": "bb0200e11611f0ce41afa67509e6b5358b5323fa60c1c96a9209b5c75f1d75b5",
-    "changelog": "修复新上架付费集提示「本集暂无可播放片源」：上游内联列表只给 ByteVC2（私有编码，无法解码），改从 fallback_api 按 codec_type=1 取 HEVC 片源；修复《万妖图录传》等剧详情页看不到其他季：红果网页搜索接口接入风控（444）后，站内搜索与分季改用 App 搜索接口（tab_type=29）",
-    "page_url": "https://gitee.com/midpoint/guoman/releases/tag/v1.0.40-win64",
+    "version": "1.0.41",
+    "zip_url": "https://gitee.com/midpoint/guoman/releases/download/v1.0.41-win64/Guoman-1.0.41-win64-portable.zip",
+    "sha256": "ffab04b0370626bff6da92398b904ace9f1beb9150acc38f728b957306c9bcef",
+    "changelog": "新增跨设备同步：在设置页填入相同的同步账号与密钥，手机和电脑即可互相同步收藏与播放历史（历史删除、取消收藏也会同步），数据经 AES-256-GCM 加密后存储",
+    "page_url": "https://gitee.com/midpoint/guoman/releases/tag/v1.0.41-win64",
     "channels": [
       {
         "name": "Gitee 国内",
-        "url": "https://gitee.com/midpoint/guoman/releases/download/v1.0.40-win64/Guoman-1.0.40-win64-portable.zip"
+        "url": "https://gitee.com/midpoint/guoman/releases/download/v1.0.41-win64/Guoman-1.0.41-win64-portable.zip"
       }
     ]
   },
