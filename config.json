@@ -146,15 +146,15 @@
   },
   "desktop_update": {
     "enabled": true,
-    "version": "1.0.41",
-    "zip_url": "https://gitee.com/midpoint/guoman/releases/download/v1.0.41-win64/Guoman-1.0.41-win64-portable.zip",
-    "sha256": "ffab04b0370626bff6da92398b904ace9f1beb9150acc38f728b957306c9bcef",
-    "changelog": "新增跨设备同步：在设置页填入相同的同步账号与密钥，手机和电脑即可互相同步收藏与播放历史（历史删除、取消收藏也会同步），数据经 AES-256-GCM 加密后存储",
-    "page_url": "https://gitee.com/midpoint/guoman/releases/tag/v1.0.41-win64",
+    "version": "1.0.42",
+    "zip_url": "https://gitee.com/midpoint/guoman/releases/download/v1.0.42-win64/Guoman-1.0.42-win64-portable.zip",
+    "sha256": "009cbb72f60eacff29739ecea24f45a39b91be9dca897f48fd055055289a74f1",
+    "changelog": "修复跨设备同步不生效：回到首页或打开设置页时都会自动同步，「继续观看」能及时出现另一台设备的播放记录；进入设置页不再覆盖正在输入的同步账号与密钥",
+    "page_url": "https://gitee.com/midpoint/guoman/releases/tag/v1.0.42-win64",
     "channels": [
       {
         "name": "Gitee 国内",
-        "url": "https://gitee.com/midpoint/guoman/releases/download/v1.0.41-win64/Guoman-1.0.41-win64-portable.zip"
+        "url": "https://gitee.com/midpoint/guoman/releases/download/v1.0.42-win64/Guoman-1.0.42-win64-portable.zip"
       }
     ]
   },
