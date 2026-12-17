@@ -146,15 +146,15 @@
   },
   "desktop_update": {
     "enabled": true,
-    "version": "1.0.43",
-    "zip_url": "https://gitee.com/midpoint/guoman/releases/download/v1.0.43-win64/Guoman-1.0.43-win64-portable.zip",
-    "sha256": "95769e4d6ee74f5821a2a7e00f0bb81af7a58d540159c01dfa9e2233eee56a4e",
-    "changelog": "新增自动定时同步：程序运行时每分钟自动同步一次收藏与播放历史，「继续观看」无需手动点保存并同步即可更新",
-    "page_url": "https://gitee.com/midpoint/guoman/releases/tag/v1.0.43-win64",
+    "version": "1.0.44",
+    "zip_url": "https://gitee.com/midpoint/guoman/releases/download/v1.0.44-win64/Guoman-1.0.44-win64-portable.zip",
+    "sha256": "a3938fcff7c3149a60c664b95a1700b2e68acf7c1399e57d9cc0c459df15ce6e",
+    "changelog": "修复跨设备同步进度互相覆盖：暂停中的播放页不再每 5 秒重复刷新旧进度的时间戳，另一台设备较新的观看进度不会被拉回旧集",
+    "page_url": "https://gitee.com/midpoint/guoman/releases/tag/v1.0.44-win64",
     "channels": [
       {
         "name": "Gitee 国内",
-        "url": "https://gitee.com/midpoint/guoman/releases/download/v1.0.43-win64/Guoman-1.0.43-win64-portable.zip"
+        "url": "https://gitee.com/midpoint/guoman/releases/download/v1.0.44-win64/Guoman-1.0.44-win64-portable.zip"
       }
     ]
   },
