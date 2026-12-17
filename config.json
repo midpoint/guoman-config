@@ -131,17 +131,17 @@
   },
   "update": {
     "enabled": true,
-    "version_code": 40,
-    "version_name": "1.0.39",
+    "version_code": 41,
+    "version_name": "1.0.40",
     "apk_url": "",
     "channels": [
       {
         "name": "Gitee 国内",
-        "url": "https://gitee.com/midpoint/guoman/releases/download/v1.0.39/app-debug.apk"
+        "url": "https://gitee.com/midpoint/guoman/releases/download/v1.0.40/app-debug.apk"
       }
     ],
-    "sha256": "6e43d72d3c84f55253b12c3763f9fc71a6b5df1bbbfe1d81749cd007ce897b31",
-    "changelog": "新增自动定时同步：App 在前台时每分钟自动同步一次收藏与播放历史，「继续观看」无需手动点保存并同步即可更新",
+    "sha256": "7f6f7afa71a9d64d0150d6e0c5c90fb3ab83fe363ffaf3618479325c4cee25e2",
+    "changelog": "修复跨设备同步进度互相覆盖：暂停中的播放页不再每 5 秒重复刷新旧进度的时间戳，另一台设备较新的观看进度不会被拉回旧集",
     "force": false
   },
   "desktop_update": {
